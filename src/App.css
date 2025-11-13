@@ -1,0 +1,35 @@
+.popup-container {
+  width: 300px;
+  padding: 16px;
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border-bottom: 1px solid #ddd;
+  padding: 6px;
+  text-align: left;
+}
+
+.clear-btn {
+  background: #ff5c5c;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #e64545;
+}
