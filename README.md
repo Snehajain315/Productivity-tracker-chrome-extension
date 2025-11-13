@@ -1,3 +1,7 @@
+# Productivity-tracker-chrome-extension
+
+this is a chrome extension project which tracks the screentime of apps
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
